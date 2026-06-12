@@ -1,0 +1,38 @@
+/* ==========================================================================
+   1. Bootstrap Breakpoints (Layering styles upwards)
+   ========================================================================== */
+
+/* extra small */
+@media (min-width: 320px) {
+    .navbar-nav {
+        .dropdown-menu {
+            transform: none;
+        }
+    }
+}
+
+/* Small devices (Landscape phones, 576px and up) */
+@media (min-width: 576px) {}
+
+/* Medium devices (Tablets, 768px and up) */
+@media (min-width: 768px) {}
+
+/* Large devices (Small laptops / Desktops, 992px and up) */
+@media (min-width: 992px) {
+    .navbar-nav {
+        .dropdown-menu {
+            left: 50%;
+            transform: translate(-50%);
+        }
+    }
+
+    .heading {
+        /* width: 70%; */
+    }
+}
+
+/* Extra large devices (Laptops / Desktops, 1200px and up) */
+@media (min-width: 1200px) {}
+
+/* Extra extra large devices (Large desktops, 1400px and up) */
+@media (min-width: 1400px) {}

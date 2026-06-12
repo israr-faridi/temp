@@ -1,0 +1,309 @@
+/* Navbar Start */
+.navbar-expand-lg .navbar-collapse {
+    justify-content: center;
+}
+
+
+
+.navbar-nav {
+    gap: 20px;
+
+    .dropdown:has(.dropdown-item.active) {
+        .dropdown-toggle {
+            color: var(--secondary) !important;
+
+        }
+    }
+
+    .nav-item.dropdown {
+        transition: all 0.3s ease-in-out;
+
+        &:hover {
+
+            .dropdown-menu {
+                display: block;
+                margin-top: 0;
+                /* Prevents a gap that can cause the mouse to glitch out */
+                opacity: 1;
+                visibility: visible;
+            }
+        }
+    }
+
+    .nav-link {
+        font-size: 1.1rem;
+        font-family: var(--font-500);
+        transition: all 0.3s ease-in-out;
+
+        &:hover {
+            color: var(--secondary);
+        }
+    }
+
+    .nav-link.active {
+
+        color: var(--secondary);
+    }
+
+    .dropdown-menu {
+        left: 50%;
+        transform: translate(-50%);
+        padding: 10px;
+        overflow: hidden;
+        text-align: center;
+        background-color: var(--primary);
+        transition: all 0.3s ease-in-out;
+
+        .dropdown-item {
+            border-radius: 20px;
+            transition: all 0.2s ease-in-out;
+            color: #fff;
+            font-size: 1.1rem;
+            font-family: var(--font-500);
+
+            &:hover {
+                background: var(--secondary);
+                color: var(--primary);
+            }
+        }
+
+        .dropdown-item.active {
+            &:active {
+                color: var(--primary);
+                text-decoration: none;
+                background-color: var(--secondary);
+            }
+
+            color: var(--primary);
+            text-decoration: none;
+            background-color: var(--secondary);
+        }
+    }
+
+
+
+
+}
+
+.navbar {
+    .offcanvas-body {
+        justify-content: center !important;
+    }
+
+    .navbar-toggler:focus {
+        text-decoration: none;
+        background: var(--primary);
+        box-shadow: 0px 0px 2px 3px var(--secondary);
+
+        .navbar-toggler-icon {
+            filter: invert(1);
+        }
+    }
+
+
+}
+
+
+
+
+
+/* Footer */
+
+footer {
+    padding-top: 60px;
+
+    background: var(--secondary);
+}
+
+.footer-data p {
+    color: #fff;
+    font-family: var(--font-400);
+    margin: 20px 0;
+}
+
+.footer-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.footer-icons a {
+    text-decoration: none;
+    font-size: 1.4rem;
+    border-radius: 50px;
+    padding: 4px 10px;
+    background: var(--primary);
+    color: #fff;
+    transition: all 0.3s ease-in-out;
+
+    &:hover {
+        color: var(--primary);
+        background: #fff;
+    }
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-nav-box {
+    h4 {
+        font-family: var(--font-500);
+        color: #fff;
+        margin-bottom: 10px;
+    }
+
+    ul {
+        margin: 0;
+        padding: 0;
+
+        li {
+            list-style: none;
+
+            a {
+                text-decoration: none;
+                color: #FFF;
+                font-family: var(--font-400);
+                transition: all 0.3s ease-in-out;
+
+                &:hover {
+                    color: var(--primary);
+                }
+
+            }
+
+            a.active {
+                color: var(--primary) !important;
+            }
+        }
+    }
+}
+
+.footer-bottom {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+
+
+    p {
+        margin-bottom: 0;
+        padding-bottom: 14px;
+        color: #fff;
+        font-family: var(--font-400);
+
+        span {
+            background-image: linear-gradient(180deg, #FFB563 0%, #996D3B 100%);
+            background-size: 100%;
+            -webkit-background-clip: text;
+            -moz-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            -moz-text-fill-color: transparent;
+            font-size: 1.4rem;
+            font-family: var(--font-700);
+            margin-right: 4px;
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+/* Modal */
+.Mymodal {
+    .form-label {
+        font-family: var(--font-500);
+        font-size: 1rem;
+    }
+
+    .fromBtn {
+        text-align: right;
+
+        .btn {
+            background: var(--secondary);
+            transition: all 0.3s ease-in-out;
+
+            &:hover {
+                color: var(--secondary);
+                border-color: var(--secondary);
+                background: none;
+            }
+        }
+    }
+
+    .btn-close:focus {
+        box-shadow: none !important;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* EmailForm */
+.emailFrom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #FFFFFF;
+    width: fit-content;
+    margin: auto;
+    margin-top: 20px;
+    border-radius: 50px;
+    padding: 6px;
+
+    .input-container {
+        display: flex;
+        align-items: center;
+
+        input {
+            padding: 0 12px;
+            background: transparent;
+            border: none;
+            outline: none;
+            width: 280px;
+        }
+
+        i {
+            font-size: 1.6rem;
+            color: red;
+        }
+    }
+
+}
+
+/* Thank You Popup */
+/* Styling the Success Popup */
+.thank-you-popup {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--secondary);
+    /* Success Green */
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    animation: fadeInOut 3s ease-in-out;
+
+    p {
+        color: #fff;
+        margin: 0;
+    }
+}
